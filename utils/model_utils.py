@@ -288,7 +288,7 @@ def compute_expected_theta_sweeps(
         d_sweeps[ind].append((bd_rel_md, bump_dist))
         
     d_expected_sweeps = {}
-    for k in d_sweeps:
+    for k in range(len(d_sweeps)):
         sweep_angle = []
         sweep_distance = []
         for bd_rel_md, bump_dist in d_sweeps[k]:
